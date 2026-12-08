@@ -1,5 +1,4 @@
-2
+1
 https://github.com/kellerzz/KellerSS-Android/raw/main/KellerSS.apk
-- Fix do parser (TDZ _rtRoot)
 - UI nova: título com strip LED, QR com moldura HUD, footer com Discord/Insta
 - Auto-update
